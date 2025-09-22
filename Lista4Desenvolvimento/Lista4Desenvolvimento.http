@@ -1,0 +1,6 @@
+@Lista4Desenvolvimento_HostAddress = http://localhost:5087
+
+GET {{Lista4Desenvolvimento_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
